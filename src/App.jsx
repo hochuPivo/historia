@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 
 const SITE_NAME = 'HISTORIA';
-const SITE_SUBTITLE = 'Бутик-отель в центре города';
+const SITE_SUBTITLE = 'ОТЕЛЬ, РЕСТОРАН, СПА';
 const PHONE = '+7 (000) 000-00-00';
 const ADDRESS = 'г. Москва, ул. *****, д. ***';
 const EMAIL = 'example@email.ru';
