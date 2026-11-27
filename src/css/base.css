@@ -58,3 +58,12 @@ img {
   font-size: 13px;
   text-align: center;
 }
+
+.hero__title,
+.about__title,
+.rooms__title,
+.contacts__title,
+.contacts__card-logo,
+.footer__logo {
+  font-weight: 400 !important;
+}
