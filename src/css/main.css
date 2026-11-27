@@ -1,0 +1,11 @@
+@import 'fonts.css';
+@import 'variables.css';
+@import 'base.css';
+@import 'components/btn.css';
+@import 'components/stars.css';
+@import 'modules/header.css';
+@import 'modules/hero.css';
+@import 'modules/about.css';
+@import 'modules/rooms.css';
+@import 'modules/contacts.css';
+@import 'modules/footer.css';

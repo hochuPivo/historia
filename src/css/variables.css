@@ -1,0 +1,91 @@
+:root {
+  --color-dark: #120404;
+  --color-dark-70: rgba(18, 4, 4, 0.7);
+  --color-dark-50: rgba(18, 4, 4, 0.5);
+  --color-white: #FFFFFF;
+  --color-white-60: rgba(255, 255, 255, 0.6);
+  --color-footer-logo: #040C12;
+  --color-footer-copy: #8A94A0;
+  --color-border: #E5E7EB;
+  --bg-placeholder: #EAE5DF;
+  --font-serif: 'Cormorant', serif;
+  --font-sans: 'Jost', sans-serif;
+  --font-copy: 'Montserrat', sans-serif;
+  --transition-base: all 0.25s ease;
+  --section-padding-y: 100px;         
+  --section-padding-bottom: 60px;     
+  --section-gap: 70px;               
+  --grid-gap: 50px;                  
+  --columns-gap: 60px;               
+  --card-gap: 30px;                  
+  --container-padding: 60px;
+  --space-xs: 8px;
+  --space-sm: 16px;
+  --space-md: 24px;
+  --space-lg: 40px;
+  --space-xl: 60px;
+  --btn-padding-y: 10px;
+  --btn-padding-x: 24px;
+  --btn-header-padding-y: 10px;
+  --btn-header-padding-x: 20px;
+  --btn-hero-padding-y: 17px;
+  --btn-hero-padding-x: 42px;
+  --btn-room-padding-y: 13px;
+  --btn-room-padding-x: 48px;
+  --btn-all-rooms-padding-y: 10px;
+  --btn-all-rooms-padding-x: 30px;
+  --block-max-width: 2048px;
+}
+@media (max-width: 1399.98px) {
+  :root {
+    --container-padding: 40px;
+    --grid-gap: 30px;
+    --columns-gap: 40px;
+  }
+}
+@media (max-width: 1199.98px) {
+  :root {
+    --container-padding: 30px;
+    --grid-gap: 30px;
+    --columns-gap: 40px;
+    --btn-room-padding-y: 11px;
+    --btn-room-padding-x: 32px;
+    --btn-hero-padding-y: 15px;
+    --btn-hero-padding-x: 36px;
+  }
+}
+@media (max-width: 991.98px) {
+  :root {
+    --section-padding-y: 70px;
+    --section-padding-bottom: 50px;
+    --section-gap: 50px;
+    --grid-gap: 35px;
+    --columns-gap: 30px;
+    --container-padding: 24px;
+  }
+}
+@media (max-width: 767.98px) {
+  :root {
+    --container-padding: 20px;
+    --grid-gap: 45px;
+    --columns-gap: 24px;
+  }
+}
+@media (max-width: 575.98px) {
+  :root {
+    --section-padding-y: 50px;
+    --section-padding-bottom: 30px;
+    --section-gap: 36px;
+    --grid-gap: 30px;
+    --card-gap: 20px;
+    --container-padding: 16px;
+    --btn-header-padding-y: 8px;
+    --btn-header-padding-x: 14px;
+    --btn-hero-padding-y: 14px;
+    --btn-hero-padding-x: 20px;
+    --btn-room-padding-y: 12px;
+    --btn-room-padding-x: 20px;
+    --btn-all-rooms-padding-y: 12px;
+    --btn-all-rooms-padding-x: 20px;
+  }
+}
