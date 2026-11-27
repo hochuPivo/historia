@@ -139,21 +139,21 @@ export default function App() {
               <div className="hero__gallery">
                 <div className="hero__gallery-item media-box">
                   <img
-                    src="/images/hero-1.jpg"
+                    src="./images/hero-1.jpg"
                     alt={`${SITE_NAME} 1`}
                     className="hero__gallery-image"
                   />
                 </div>
                 <div className="hero__gallery-item media-box">
                   <img
-                    src="/images/hero-2.jpg"
+                    src="./images/hero-2.jpg"
                     alt={`${SITE_NAME} 2`}
                     className="hero__gallery-image"
                   />
                 </div>
                 <div className="hero__gallery-item media-box">
                   <img
-                    src="/images/hero-3.jpg"
+                    src="./images/hero-3.jpg"
                     alt={`${SITE_NAME} 3`}
                     className="hero__gallery-image"
                   />
@@ -186,7 +186,7 @@ export default function App() {
           </div>
           <div className="about__banner media-box">
             <img
-              src="/images/about-banner.jpg"
+              src="./images/about-banner.jpg"
               alt={`Атмосфера отеля ${SITE_NAME}`}
               className="about__image"
             />
@@ -205,7 +205,7 @@ export default function App() {
               <article className="room-card">
                 <div className="room-card__img-box media-box">
                   <img
-                    src="/images/room-junior-suite.jpg"
+                    src="./images/room-junior-suite.jpg"
                     alt="Номер Junior Suite"
                     className="room-card__image room-card__image--flipped"
                   />
@@ -223,7 +223,7 @@ export default function App() {
               <article className="room-card">
                 <div className="room-card__img-box media-box">
                   <img
-                    src="/images/room-classic-suite.jpg"
+                    src="./images/room-classic-suite.jpg"
                     alt="Номер Classic Suite"
                     className="room-card__image"
                   />
@@ -241,7 +241,7 @@ export default function App() {
               <article className="room-card">
                 <div className="room-card__img-box media-box">
                   <img
-                    src="/images/room-presidential-suite.jpg"
+                    src="./images/room-presidential-suite.jpg"
                     alt="Номер Presidential Suite"
                     className="room-card__image"
                   />
